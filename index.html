@@ -245,8 +245,7 @@ img, video {
     flex-direction: column;
     gap: 1rem;
 }
-#pub-card-container h5.year-heading,
-#pub-card-container h5.topic-heading {
+#pub-card-container h5.year-heading {
     font-size: 1rem;
     font-weight: 600;
     color: var(--text-secondary);
@@ -254,8 +253,7 @@ img, video {
     border-bottom: 1px solid var(--divider);
     margin-top: 1rem;
 }
-#pub-card-container h5.year-heading:first-child,
-#pub-card-container h5.topic-heading:first-child {
+#pub-card-container h5.year-heading:first-child {
     margin-top: 0;
 }
 
@@ -4142,15 +4140,35 @@ a.venue-badge:hover {
                 <span class="section-heading">Publications</span>
                 <a class="filter-pill active" id="filter-selected" href="javascript:;" onclick="filterSelected()">Selected</a>
                 <a class="filter-pill" id="filter-date" href="javascript:;" onclick="filterByDate()">All by Date</a>
-                <a class="filter-pill" id="filter-topic" href="javascript:;" onclick="filterByTopic()">All by Topic</a>
             </div>
         </div>
 
         <div id="pub-card-container">
-            <!-- ProgAgent -->
-            <div class="pub-card" id="progagent" data-topic="agent" data-year="2026" data-selected="true">
+            <!-- Lumine 2 -->
+            <div class="pub-card" id="lumine2" data-year="2026" data-selected="true">
                 <div class="card-media">
-                    <img src="assets/icons/progagent.svg?v=20261022-2" alt="ProgAgent executes tool-calling programs, keeps intermediate results in runtime variables, and returns only selected outputs to the agent.">
+                    <img src="assets/icons/lumine2.svg?v=20261203-3" alt="Lumine 2 completes the main stories of Cyberpunk 2077 in 23.7 hours and Marvel's Spider-Man 2 in 23.1 hours, and the Phantom Liberty expansion zero-shot. It is trained on over 10,000 hours of data, plays more than 100 games, and acts in real time every 200 ms.">
+                </div>
+                <div class="card-body">
+                    <div class="card-title">Lumine 2: An Open Generalist Agent for Completing Full-Length AAA Games</div>
+                    <div class="card-authors">Weihao Tan, Zhiyuan Hu, Bairen Yi, <u>Longtao Zheng</u>, Yuze Ma, Wentao Zhang, Liyuan Tan, Rundong Wang, Huihui Li, Qi Xiong, Rui Huang, Hongnan Ma, Siyuan Li, Xinrun Wang, Bo An, Mengyue Yang, Yingtian Zou</div>
+                    <div class="card-meta">
+                        <span class="venue-badge">Preprint</span>
+                        <span class="meta-sep">|</span>
+                        <a class="meta-link" target="_blank" rel="noopener" href="https://www.lumine2-ai.org/">Project Page</a>
+                        <a class="meta-link" target="_blank" rel="noopener" href="https://arxiv.org/abs/2612.02332">Paper</a>
+                        <a class="meta-link" target="_blank" rel="noopener" href="https://github.com/LumineResearch/Lumine2">Code</a>
+                        <a class="meta-link" target="_blank" rel="noopener" href="https://huggingface.co/LumineResearch/Lumine2">Model</a>
+                        <a class="meta-link" target="_blank" rel="noopener" href="https://huggingface.co/datasets/LumineResearch/Lumine2-data">Data</a>
+                    </div>
+                    <div class="card-tldr">The first open agent to complete full-length AAA games in real time, from raw pixels to keyboard and mouse</div>
+                </div>
+            </div>
+
+            <!-- ProgAgent -->
+            <div class="pub-card" id="progagent" data-year="2026" data-selected="true">
+                <div class="card-media">
+                    <img src="assets/icons/progagent.svg?v=20261203-1" alt="ProgAgent executes tool-calling programs, keeps intermediate results in runtime variables, and returns only selected outputs to the agent.">
                 </div>
                 <div class="card-body">
                     <div class="card-title">ProgAgent: Learning Tool Orchestration through Programmatic Training</div>
@@ -4163,12 +4181,12 @@ a.venue-badge:hover {
                         <a class="meta-link" target="_blank" rel="noopener" href="https://github.com/hkust-nlp/ProgAgent">Code</a>
                         <a class="meta-link" target="_blank" rel="noopener" href="https://huggingface.co/datasets/LLLeo612/ProgAgent-Environments">Environments</a>
                     </div>
-                    <div class="card-tldr">Harnessing coding capabilities for better tool use via programmatic calling, with SFT and RL on synthetic, verifiable tasks</div>
+                    <div class="card-tldr">Agents orchestrate tools by writing programs, so only selected outputs enter the context</div>
                 </div>
             </div>
 
             <!-- AutoCompact -->
-            <div class="pub-card" id="autocompact" data-topic="agent" data-year="2026" data-selected="true">
+            <div class="pub-card" id="autocompact" data-year="2026" data-selected="true">
                 <div class="card-media">
                     <div class="autocompact-diagram" role="img" aria-label="A context window calls compact, then an arrow from below leads to a concise summary that continues to a final answer.">
                                 <div class="autocompact-context autocompact-context--before" aria-hidden="true">
@@ -4203,12 +4221,12 @@ a.venue-badge:hover {
                         <a class="meta-link" target="_blank" href="https://arxiv.org/abs/2610.02163">Paper</a>
                         <a class="meta-link" target="_blank" href="https://autocompact.github.io">Blog</a>
                     </div>
-                    <div class="card-tldr">Teaching coding agents to adaptively compress noisy history into useful context</div>
+                    <div class="card-tldr">The policy learns when and how to compact its own context during long-horizon coding tasks</div>
                 </div>
             </div>
 
             <!-- AgentBrew -->
-            <div class="pub-card" id="agentbrew" data-topic="agent" data-year="2026" data-selected="true">
+            <div class="pub-card" id="agentbrew" data-year="2026" data-selected="true">
                 <div class="card-media">
                     <div class="agentbrew-diagram" role="img" aria-label="Trajectory filtering keeps only successful trajectories and discards failed ones entirely. AgentBrew keeps every raw trajectory and scores each action, so useful actions inside failed trajectories still contribute training signal.">
                         <div class="agentbrew-panel agentbrew-panel--problem">
@@ -4239,12 +4257,12 @@ a.venue-badge:hover {
                         <span class="meta-sep">|</span>
                         <a class="meta-link" target="_blank" href="https://arxiv.org/abs/2609.05837">Paper</a>
                     </div>
-                    <div class="card-tldr">Training tool-use agents offline from raw, unfiltered real-world trajectories without task verifiers</div>
+                    <div class="card-tldr">Trains tool-use agents offline from raw, unfiltered real-world trajectories, without task verifiers</div>
                 </div>
             </div>
 
             <!-- Dr. MAS -->
-            <div class="pub-card" id="dr-mas" data-topic="agent,marl" data-year="2026" data-selected="true">
+            <div class="pub-card" id="dr-mas" data-year="2026" data-selected="true">
                 <div class="card-media">
                     <div class="drmas-diagram" role="img" aria-label="GRPO uses one shared baseline and produces unstable gradients; Dr. MAS uses a separate baseline for each agent and produces stable gradients.">
                         <div class="drmas-panel drmas-panel--problem">
@@ -4288,12 +4306,12 @@ a.venue-badge:hover {
                         <a class="meta-link" target="_blank" href="https://github.com/langfengQ/DrMAS">Code</a>
                         <span class="stars-count"><svg viewBox="0 0 16 16"><path d="M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25z"/></svg><span data-stars="langfengQ/DrMAS"></span></span>
                     </div>
-                    <div class="card-tldr">Stable training algorithm and open-source codebase for multi-agent LLM RL</div>
+                    <div class="card-tldr">Normalizes advantages per agent to stabilize multi-agent LLM RL, with an open-source training codebase</div>
                 </div>
             </div>
 
             <!-- OTB -->
-            <div class="pub-card" id="optimal-token-baseline" data-topic="agent" data-year="2026" data-selected="true">
+            <div class="pub-card" id="optimal-token-baseline" data-year="2026" data-selected="true">
                 <div class="card-media">
                     <div class="otb-diagram" role="img" aria-label="GRPO uses a shared sequence-level baseline and has high gradient variance. The Optimal Token Baseline produces distinct token-level baselines and lower gradient variance.">
                         <div class="otb-panel otb-panel--problem">
@@ -4340,12 +4358,12 @@ a.venue-badge:hover {
                         <a class="meta-link" target="_blank" href="https://github.com/verl-project/verl/tree/main/examples/otb_trainer">Code (verl)</a>
                         <span class="stars-count"><svg viewBox="0 0 16 16"><path d="M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25z"/></svg><span data-stars="verl-project/verl"></span></span>
                     </div>
-                    <div class="card-tldr">A token-level baseline prevents RL training collapse and reduces token consumption</div>
+                    <div class="card-tldr">A variance-optimal token-level baseline that prevents RL training collapse and reduces token consumption</div>
                 </div>
             </div>
 
             <!-- Dr. Kernel -->
-            <div class="pub-card" id="dr-kernel" data-topic="agent" data-year="2026" data-selected="true">
+            <div class="pub-card" id="dr-kernel" data-year="2026" data-selected="true">
                 <div class="card-media">
                     <div class="drkernel-diagram" role="img" aria-label="Dr. Kernel contributions: KernelGYM executes generated Triton kernels on GPUs and checks correctness, speed, and reward hacking; multi-turn reinforcement learning and test-time scaling iteratively improve generated kernels.">
                         <div class="drkernel-foundation">
@@ -4396,12 +4414,12 @@ a.venue-badge:hover {
                         <a class="meta-link" target="_blank" href="https://github.com/hkust-nlp/KernelGYM">Code</a>
                         <span class="stars-count"><svg viewBox="0 0 16 16"><path d="M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25z"/></svg><span data-stars="hkust-nlp/KernelGYM"></span></span>
                     </div>
-                    <div class="card-tldr">Optimizing Triton kernel generation with multi-turn RL and test-time scaling</div>
+                    <div class="card-tldr">Multi-turn RL for Triton kernels in KernelGYM, with checks against reward hacking, leave-one-out credit, and test-time scaling</div>
                 </div>
             </div>
 
             <!-- SimpleTIR -->
-            <div class="pub-card" id="simpletir" data-topic="agent" data-year="2025" data-selected="true">
+            <div class="pub-card" id="simpletir" data-year="2025" data-selected="true">
                 <div class="card-media">
                     <div class="simpletir-diagram" role="img" aria-label="SimpleTIR filters trajectories containing void turns that produce neither code nor a final answer. This prevents unstable policy updates, producing rising scores and stable gradient norms compared with naive multi-turn training.">
                         <div class="simpletir-filter">
@@ -4452,12 +4470,12 @@ a.venue-badge:hover {
                         <a class="meta-link" target="_blank" href="https://github.com/ltzheng/SimpleTIR">Code</a>
                         <span class="stars-count"><svg viewBox="0 0 16 16"><path d="M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25z"/></svg><span data-stars="ltzheng/SimpleTIR"></span></span>
                     </div>
-                    <div class="card-tldr">Simple trajectory filtering stabilizes multi-turn RL and emerges diverse reasoning</div>
+                    <div class="card-tldr">Filtering trajectories with void turns stabilizes multi-turn tool-integrated RL, and diverse reasoning patterns emerge</div>
                 </div>
             </div>
 
             <!-- CoSo -->
-            <div class="pub-card" id="coso" data-topic="agent" data-year="2025" data-selected="true">
+            <div class="pub-card" id="coso" data-year="2025" data-selected="true">
                 <div class="card-media">
                     <div class="coso-diagram" role="img" aria-label="Soft RL encourages uniform exploration across tokens. CoSo measures each token's counterfactual impact on the action, giving less exploration to low-impact tokens and more exploration to action-critical tokens.">
                         <div class="coso-panel coso-panel--uniform" aria-hidden="true">
@@ -4502,12 +4520,12 @@ a.venue-badge:hover {
                         <a class="meta-link" target="_blank" href="https://github.com/langfengQ/verl-agent">Code</a>
                         <span class="stars-count"><svg viewBox="0 0 16 16"><path d="M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25z"/></svg><span data-stars="langfengQ/verl-agent"></span></span>
                     </div>
-                    <div class="card-tldr">Finetuning VLM agents with online RL</div>
+                    <div class="card-tldr">Weights entropy regularization by each token's counterfactual effect on the action, for efficient online RL of VLM agents</div>
                 </div>
             </div>
 
             <!-- Cradle -->
-            <div class="pub-card" id="cradle" data-topic="agent" data-year="2024" data-selected="true">
+            <div class="pub-card" id="cradle" data-year="2024" data-selected="true">
                 <div class="card-media">
                     <div class="cradle-diagram" role="img" aria-label="Cradle gathers visual and text information, reflects on outcomes, infers the next task, curates reusable skills with episodic and procedural memory, plans an action, and executes it in the environment.">
                         <video class="cradle-hover-video" data-hover-preview src="data/projects/cradle.mp4" playsinline muted loop preload="metadata" tabindex="-1" aria-hidden="true"></video>
@@ -4552,12 +4570,12 @@ a.venue-badge:hover {
                         <a class="meta-link" target="_blank" href="https://github.com/BAAI-Agents/Cradle">Code</a>
                         <span class="stars-count"><svg viewBox="0 0 16 16"><path d="M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25z"/></svg><span data-stars="BAAI-Agents/Cradle"></span></span>
                     </div>
-                    <div class="card-tldr">A general computer-control agent that acts through visual observations and keyboard/mouse input</div>
+                    <div class="card-tldr">Controls commercial games and desktop software through screenshots and keyboard/mouse only, with self-reflection and reusable skills</div>
                 </div>
             </div>
 
             <!-- MEMO -->
-            <div class="pub-card" id="memo" data-topic="video" data-year="2024" data-selected="false">
+            <div class="pub-card" id="memo" data-year="2024" data-selected="false">
                 <div class="card-media">
                     <div class="memo-diagram" role="img" aria-label="A portrait image and centered audio waveform flow through long video memory, multi-modal attention, and emotional conditioning to produce an expressive talking video.">
                         <video class="memo-result-video" data-hover-preview src="data/projects/memo.mp4" playsinline muted loop preload="metadata" tabindex="-1" aria-hidden="true"></video>
@@ -4597,7 +4615,7 @@ a.venue-badge:hover {
             </div>
 
             <!-- AgentStudio -->
-            <div class="pub-card" id="agentstudio" data-topic="agent" data-year="2024" data-selected="true">
+            <div class="pub-card" id="agentstudio" data-year="2024" data-selected="true">
                 <div class="card-media">
                     <div class="agentstudio-diagram" role="img" aria-label="AgentStudio accepts GUI, API, and CLI actions in real-world operating-system environments and produces video, image, and text observations; its tools support task, GUI, and video annotation, and its benchmarks include GroundUI, IDMBench, and CriticBench.">
                         <div class="agentstudio-environment">
@@ -4662,12 +4680,12 @@ a.venue-badge:hover {
                         <a class="meta-link" target="_blank" href="https://huggingface.co/agent-studio">Data</a>
                         <span class="stars-count"><svg viewBox="0 0 16 16"><path d="M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25z"/></svg><span data-stars="ltzheng/agent-studio"></span></span>
                     </div>
-                    <div class="card-tldr">A trinity of environments, tools, and benchmarks for general virtual agents</div>
+                    <div class="card-tldr">Environments, tools, and benchmarks for virtual agents that use GUI, CLI, and APIs on real devices</div>
                 </div>
             </div>
 
             <!-- FinAgent -->
-            <div class="pub-card" id="finagent" data-topic="agent" data-year="2024" data-selected="false">
+            <div class="pub-card" id="finagent" data-year="2024" data-selected="false">
                 <div class="card-media">
                     <div class="finagent-diagram" role="img" aria-label="FinAgent combines multimodal market data with memory, hierarchical reflection, reasoning, and tools to output a buy, hold, or sell action.">
                         <div class="finagent-stage">
@@ -4713,7 +4731,7 @@ a.venue-badge:hover {
             </div>
 
             <!-- Synapse -->
-            <div class="pub-card" id="synapse" data-topic="agent" data-year="2023" data-selected="true">
+            <div class="pub-card" id="synapse" data-year="2023" data-selected="true">
                 <div class="card-media">
                     <div class="synapse-diagram" role="img" aria-label="Synapse retrieves similar exemplary trajectories from memory, abstracts raw browser observations into clean observations, and uses the full alternating observation-action history to generate the next macro action.">
                         <video class="synapse-result-video" data-hover-preview src="data/projects/synapse.mp4" playsinline muted loop preload="metadata" tabindex="-1" aria-hidden="true"></video>
@@ -4766,12 +4784,12 @@ a.venue-badge:hover {
                         <a class="meta-link" target="_blank" href="https://github.com/ltzheng/Synapse">Code</a>
                         <span class="stars-count"><svg viewBox="0 0 16 16"><path d="M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25z"/></svg><span data-stars="ltzheng/Synapse"></span></span>
                     </div>
-                    <div class="card-tldr">One of the earliest web agents with state abstraction, trajectory prompting, and memory</div>
+                    <div class="card-tldr">One of the earliest web agents, with state abstraction, trajectory-as-exemplar prompting, and exemplar memory</div>
                 </div>
             </div>
 
             <!-- TWOSOME -->
-            <div class="pub-card" id="twosome" data-topic="agent" data-year="2023" data-selected="true">
+            <div class="pub-card" id="twosome" data-year="2023" data-selected="true">
                 <div class="card-media">
                     <div class="twosome-diagram" role="img" aria-label="TWOSOME builds an actor and critic on one shared frozen language model. The actor uses trainable LoRA parameters to produce the action policy, while an MLP critic predicts value from the observation representation. PPO updates only LoRA and the MLP. Word Normalization averages token scores by the number of words, removing the bias against longer action prompts.">
                         <video class="twosome-result-video" data-hover-preview src="data/projects/twosome.mp4" playsinline muted loop preload="metadata" tabindex="-1" aria-hidden="true"></video>
@@ -4819,12 +4837,12 @@ a.venue-badge:hover {
                         <a class="meta-link" target="_blank" href="https://github.com/WeihaoTan/TWOSOME">Code</a>
                         <span class="stars-count"><svg viewBox="0 0 16 16"><path d="M8 .25a.75.75 0 01.673.418l1.882 3.815 4.21.612a.75.75 0 01.416 1.279l-3.046 2.97.719 4.192a.75.75 0 01-1.088.791L8 12.347l-3.766 1.98a.75.75 0 01-1.088-.79l.72-4.194L.818 6.374a.75.75 0 01.416-1.28l4.21-.611L7.327.668A.75.75 0 018 .25z"/></svg><span data-stars="WeihaoTan/TWOSOME"></span></span>
                     </div>
-                    <div class="card-tldr">Finetuning LLM agents with online RL</div>
+                    <div class="card-tldr">Aligns LLM agents with embodied environments through online PPO, with word-level normalization of action likelihoods</div>
                 </div>
             </div>
 
             <!-- Causal AHT -->
-            <div class="pub-card" id="causal-aht" data-topic="marl" data-year="2023" data-selected="false">
+            <div class="pub-card" id="causal-aht" data-year="2023" data-selected="false">
                 <div class="card-media">
                     <div class="causal-diagram" role="img" aria-label="Our agent cooperates with different teammate instances on a joint task. In the baseline, Action A is learned mostly with Teammate 1 and Action B mostly with Teammate 2, so teammate differences bias the action comparison. CTCAT adjusts overrepresented and underrepresented teammates within each action, producing a stable action choice when teammate proportions change.">
                         <div class="causal-panel causal-panel--problem">
@@ -4866,7 +4884,7 @@ a.venue-badge:hover {
             </div>
 
             <!-- MAGENTA -->
-            <div class="pub-card" id="magenta" data-topic="marl" data-year="2022" data-selected="false">
+            <div class="pub-card" id="magenta" data-year="2022" data-selected="false">
                 <div class="card-media">
                     <div class="magenta-diagram" role="img" aria-label="Honor of Kings, StarCraft II, and Neural MMO represent agents and game units as entity tokens for one shared MAGENTA Entity Transformer. The resulting generalist policy supports varying numbers of agents.">
                         <div class="magenta-stage">
@@ -4911,7 +4929,7 @@ a.venue-badge:hover {
             </div>
 
             <!-- SPC -->
-            <div class="pub-card" id="skilled-population" data-topic="marl" data-year="2022" data-selected="false">
+            <div class="pub-card" id="skilled-population" data-year="2022" data-selected="false">
                 <div class="card-media">
                     <div class="spc-diagram" role="img" aria-label="SPC uses a contextual-bandit teacher to select a curriculum for a population-invariant hierarchical-skill student, reaching about 50 percent win rate in 11-versus-11 Google Research Football after 200 million training steps.">
                         <video class="spc-result-video" data-hover-preview src="data/projects/spc.mp4" playsinline muted loop preload="metadata" tabindex="-1" aria-hidden="true"></video>
@@ -4985,16 +5003,9 @@ a.venue-badge:hover {
     const container = document.getElementById('pub-card-container');
     const allPubs = Array.from(container.querySelectorAll('.pub-card'));
 
-    // Topic definitions
-    const topics = [
-        { name: 'agent', title: 'LLM RL/LLM Agents' },
-        { name: 'marl', title: 'Multi-Agent RL' },
-        { name: 'video', title: 'Video Generation' }
-    ];
-
     // Filter state
     function setActiveFilter(id) {
-        document.querySelectorAll('#filter-selected, #filter-date, #filter-topic').forEach(el => el.classList.remove('active'));
+        document.querySelectorAll('#filter-selected, #filter-date').forEach(el => el.classList.remove('active'));
         document.getElementById(id).classList.add('active');
     }
 
@@ -5036,21 +5047,12 @@ a.venue-badge:hover {
         if (preview.readyState > 0) preview.currentTime = 0;
     });
 
-    // Filters
-    window.filterSelected = function() {
-        setActiveFilter('filter-selected');
-        clearContainer();
-        allPubs.forEach(pub => {
-            if (pub.dataset.selected === 'true') appendPub(pub);
-        });
-        playVideos();
-    };
-
-    window.filterByDate = function() {
-        setActiveFilter('filter-date');
+    // Filters: both views are reverse-chronological with year headings;
+    // Selected only narrows the list.
+    function renderByYear(pubs) {
         clearContainer();
         let lastYear = null;
-        allPubs.forEach(pub => {
+        pubs.forEach(pub => {
             const year = pub.dataset.year;
             if (year !== lastYear) {
                 const h = document.createElement('h5');
@@ -5063,36 +5065,16 @@ a.venue-badge:hover {
             appendPub(pub);
         });
         playVideos();
-    };
-
-    function buildTopicView() {
-        clearContainer();
-        topics.forEach(topic => {
-            const h = document.createElement('h5');
-            h.className = 'topic-heading';
-            h.id = 'topic-' + topic.name;
-            h.textContent = topic.title;
-            container.appendChild(h);
-            allPubs.forEach(pub => {
-                if (pub.dataset.topic.indexOf(topic.name) !== -1) {
-                    // Clone for multi-topic cards so they appear in each group
-                    const matchCount = topics.filter(t => pub.dataset.topic.indexOf(t.name) !== -1).length;
-                    if (matchCount > 1 && pub.parentNode === container) {
-                        const clone = pub.cloneNode(true);
-                        clone.removeAttribute('id');
-                        container.appendChild(clone);
-                    } else {
-                        appendPub(pub);
-                    }
-                }
-            });
-        });
-        playVideos();
     }
 
-    window.filterByTopic = function() {
-        setActiveFilter('filter-topic');
-        buildTopicView();
+    window.filterSelected = function() {
+        setActiveFilter('filter-selected');
+        renderByYear(allPubs.filter(pub => pub.dataset.selected === 'true'));
+    };
+
+    window.filterByDate = function() {
+        setActiveFilter('filter-date');
+        renderByYear(allPubs);
     };
 
     // Initialize: show selected

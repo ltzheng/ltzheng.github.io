@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="138" viewBox="0 0 220 138" fill="none">
+  <rect x=".5" y=".5" width="219" height="137" fill="#f7f5f0" stroke="#b8b2ac"/>
+  <g font-family="'IBM Plex Mono', monospace" font-size="8" fill="#34312f">
+    <text x="12" y="19">Cyberpunk 2077</text>
+    <text x="12" y="44">Marvel's Spider-Man 2</text>
+    <text x="12" y="69">Phantom Liberty</text>
+    <g text-anchor="end" fill="#4f7f71">
+      <text x="208" y="19">completed · 23.7 h</text>
+      <text x="208" y="44">completed · 23.1 h</text>
+      <text x="208" y="69">completed · zero-shot</text>
+    </g>
+    <g fill="#4f7f71">
+      <rect x="12" y="24" width="196" height="5"/>
+      <rect x="12" y="49" width="196" height="5"/>
+      <rect x="12" y="74" width="196" height="5"/>
+    </g>
+    <g fill="#fffefa" stroke="#b8b2ac">
+      <rect x="12" y="92" width="62" height="34"/>
+      <rect x="79" y="92" width="62" height="34"/>
+      <rect x="146" y="92" width="62" height="34"/>
+    </g>
+    <g font-size="11" font-weight="600" text-anchor="middle">
+      <text x="43" y="108">10,000+</text>
+      <text x="110" y="108">100+</text>
+      <text x="177" y="108">200 ms</text>
+    </g>
+    <g font-size="7" fill="#8a8580" text-anchor="middle">
+      <text x="43" y="119">hours of data</text>
+      <text x="110" y="119">games</text>
+      <text x="177" y="119">real time</text>
+    </g>
+  </g>
+</svg>
