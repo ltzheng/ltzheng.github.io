@@ -4014,7 +4014,7 @@ a.venue-badge:hover {
 /* ========== Utility ========== */
 .hide { display: none !important; }
     </style>
-    <link rel="stylesheet" href="assets/css/home-editorial.css?v=20261022-2">
+    <link rel="stylesheet" href="assets/css/home-editorial.css?v=20261203-1">
 </head>
 
 <body>
@@ -4067,80 +4067,37 @@ a.venue-badge:hover {
         <div class="section-title-row">
             <h2 id="research-heading" class="section-heading">Research</h2>
         </div>
+        <p class="research-mission">Solve computer use, and use it to solve everything else.</p>
         <p class="research-intro">
-            I study the full stack of <strong>open-domain</strong> and <strong>long-horizon</strong> computer agents since 2023,<br>
-            including real-world environments, inference-time harnesses, and RL for LLM agents.
+            I work on long-horizon agents that act in the real world, co-designing environments, harnesses, and RL training as a single system.
         </p>
 
-        <div class="research-map">
-            <article class="research-stage" data-step="01">
-                <div class="stage-card">
-                    <h3>Environment</h3>
-                    <div class="stage-visual" aria-hidden="true">
-                        <img src="assets/icons/research-environment.svg" alt="" />
-                    </div>
-                </div>
-                <p class="stage-label">GUI + CLI + Code</p>
-                <div class="stage-works" aria-label="Environment-related work">
-                    <a href="#agentstudio">AgentStudio</a>
-                    <a href="#dr-kernel">Dr. Kernel</a>
-                    <a href="#cradle">Cradle</a>
-                </div>
-            </article>
-
-            <div class="research-connector" aria-label="Observation and action loop">
-                <div class="flow">
-                    <span class="flow-line forward"></span>
-                    <span class="flow-label forward">observation</span>
-                    <span class="flow-line backward"></span>
-                    <span class="flow-label backward">action</span>
-                </div>
-            </div>
-
-            <article class="research-stage" data-step="02">
-                <div class="stage-card">
-                    <h3>Harness</h3>
-                    <div class="stage-visual" aria-hidden="true">
-                        <img src="assets/icons/research-framework.svg" alt="" />
-                    </div>
-                </div>
-                <p class="stage-label">Long-horizon autonomy</p>
-                <div class="stage-works" aria-label="Harness-related work">
-                    <a href="#autocompact">AutoCompact</a>
-                    <a href="#synapse">Synapse</a>
-                    <a href="#cradle">Cradle</a>
-                    <a href="#dr-mas">Dr. MAS</a>
-                </div>
-            </article>
-
-            <div class="research-connector" aria-label="Context and reasoning loop">
-                <div class="flow">
-                    <span class="flow-line forward"></span>
-                    <span class="flow-label forward">context</span>
-                    <span class="flow-line backward"></span>
-                    <span class="flow-label backward">reasoning / action</span>
-                </div>
-            </div>
-
-            <article class="research-stage" data-step="03">
-                <div class="stage-card">
-                    <h3>LLM</h3>
-                    <div class="stage-visual" aria-hidden="true">
-                        <img src="assets/icons/research-llm.svg" alt="" />
-                    </div>
-                </div>
-                <p class="stage-label">RL self-improvement</p>
-                <div class="stage-works" aria-label="LLM self-improvement work">
-                    <a href="#autocompact">AutoCompact</a>
-                    <a href="#agentbrew">AgentBrew</a>
-                    <a href="#simpletir">SimpleTIR</a>
-                    <a href="#dr-mas">Dr. MAS</a>
-                    <a href="#dr-kernel">Dr. Kernel</a>
-                    <a href="#optimal-token-baseline">Optimal Token Baseline</a>
-                    <a href="#twosome">TWOSOME</a>
-                </div>
-            </article>
-        </div>
+        <ol class="research-directions">
+                <li class="research-direction">
+                    <h3>Real-world environments</h3>
+                    <ul>
+                        <li><strong>Computer use</strong><span>GUI, CLI, and APIs on real devices</span></li>
+                        <li><strong>Open-ended games</strong><span>AAA titles via screen, keyboard, and mouse</span></li>
+                        <li><strong>Code</strong><span>Rewards from real execution, such as GPU kernels</span></li>
+                    </ul>
+                </li>
+                <li class="research-direction">
+                    <h3>Reinforcement learning</h3>
+                    <ul>
+                        <li><strong>Black-box agentic RL</strong><span>Efficient, stable training for any agent harness</span></li>
+                        <li><strong>Stable updates</strong><span>Preventing training collapse in multi-turn rollouts</span></li>
+                        <li><strong>Credit assignment</strong><span>Baselines over tokens, turns, and agents</span></li>
+                    </ul>
+                </li>
+                <li class="research-direction">
+                    <h3>Harness for long-horizon tasks</h3>
+                    <ul>
+                        <li><strong>Context management</strong><span>Compaction learned by the policy</span></li>
+                        <li><strong>Tool orchestration</strong><span>Tools composed as programs</span></li>
+                        <li><strong>Memory and skills</strong><span>Reflection, reusable skills, and episodic memory</span></li>
+                    </ul>
+                </li>
+        </ol>
     </section>
 
     <!-- ===== Blogs ===== -->
