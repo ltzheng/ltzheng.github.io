@@ -3,10 +3,10 @@
     if (!target) return;
 
     const phrases = [
-        'I build real-world environments for computer agents.',
-        'I study agent harnesses for long-horizon computer tasks.',
-        'I train self-evolving agents with reinforcement learning.',
-        'I develop asynchronous RL systems for any harness.'
+        'I train long-horizon computer-use agents.',
+        'I build real-world environments where agents act.',
+        'I design harnesses that manage long contexts.',
+        'I scale reinforcement learning for LLM agents.'
     ];
 
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
